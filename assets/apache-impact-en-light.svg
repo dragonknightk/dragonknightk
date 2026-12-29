@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Apache Big Data Ecosystem Impact Metrics">
+  <title>Apache Big Data Ecosystem Impact Metrics</title>
+  <g font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif">
+    <rect x="1" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="23" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">100<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="23" y="79" font-size="13.5" font-weight="500" fill="#57606a">Merged PRs</text>
+    <rect x="214" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="236" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">40<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="236" y="79" font-size="13.5" font-weight="500" fill="#57606a">Apache Repos</text>
+    <rect x="427" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="449" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">40<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="449" y="79" font-size="13.5" font-weight="500" fill="#57606a">Active Days</text>
+    <rect x="640" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="662" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">130k<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="662" y="79" font-size="13.5" font-weight="500" fill="#57606a">Repo Stars Covered</text>
+    <rect x="1" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="23" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">85%<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="23" y="195" font-size="13.5" font-weight="500" fill="#57606a">Non-Doc Changes</text>
+    <rect x="214" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="236" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">10</text>
+    <text x="236" y="195" font-size="13.5" font-weight="500" fill="#57606a">Languages</text>
+    <rect x="427" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="449" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">2,800<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="449" y="195" font-size="13.5" font-weight="500" fill="#57606a">Max Lines / PR</text>
+    <rect x="640" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="662" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">30<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="662" y="195" font-size="13.5" font-weight="500" fill="#57606a">Max Files / PR</text>
+  </g>
+</svg>

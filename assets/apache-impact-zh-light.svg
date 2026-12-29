@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Apache 大数据生态贡献指标">
+  <title>Apache 大数据生态贡献指标</title>
+  <g font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif">
+    <rect x="1" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="23" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">100<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="23" y="79" font-size="13.5" font-weight="500" fill="#57606a">已合入 PR</text>
+    <rect x="214" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="236" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">40<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="236" y="79" font-size="13.5" font-weight="500" fill="#57606a">开源仓库</text>
+    <rect x="427" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="449" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">40<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="449" y="79" font-size="13.5" font-weight="500" fill="#57606a">运行天数</text>
+    <rect x="640" y="1" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="662" y="51" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">130k<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="662" y="79" font-size="13.5" font-weight="500" fill="#57606a">覆盖项目星标</text>
+    <rect x="1" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="23" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">85%<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="23" y="195" font-size="13.5" font-weight="500" fill="#57606a">非文档改动</text>
+    <rect x="214" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="236" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">10</text>
+    <text x="236" y="195" font-size="13.5" font-weight="500" fill="#57606a">编程语言</text>
+    <rect x="427" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="449" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">2,800<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="449" y="195" font-size="13.5" font-weight="500" fill="#57606a">单 PR 最大改动行</text>
+    <rect x="640" y="117" width="199" height="102" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="662" y="167" font-size="32" font-weight="700" fill="#111827" letter-spacing="-0.6">30<tspan fill="#d93b1d" font-weight="600">+</tspan></text>
+    <text x="662" y="195" font-size="13.5" font-weight="500" fill="#57606a">单 PR 最多涉及文件</text>
+  </g>
+</svg>
